@@ -1,6 +1,6 @@
 # NOVA — Everyday Essentials
 
-A considered React storefront for useful pieces across audio, desk setup, bags and accessories. The existing production URL is [nova-site-teal-kappa.vercel.app](https://nova-site-teal-kappa.vercel.app/).
+A considered React storefront for useful pieces across audio, desk setup, bags and accessories. **Live demo:** [nova-five-ebon.vercel.app](https://nova-five-ebon.vercel.app/) — start at [/shop](https://nova-five-ebon.vercel.app/shop).
 
 This project is a front-end demo. It has no backend, database, customer accounts, payment gateway or real inventory. Checkout creates a simulated order in the browser only.
 
